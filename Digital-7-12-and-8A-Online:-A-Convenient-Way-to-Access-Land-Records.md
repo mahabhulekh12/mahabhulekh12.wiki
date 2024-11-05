@@ -1,0 +1,1 @@
+With [digital 7/12](https://mahabhulekhsatbara.com/), Maharashtra citizens can now access digitally signed land records online. Download 7/12, 8A, and other property documents with ease.
